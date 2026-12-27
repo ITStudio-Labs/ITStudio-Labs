@@ -1,10 +1,6 @@
 <div align="center">
 
-# IT Studio Soft
-
-**Software that makes things simpler.**
-
-Windows programs, Android & iOS apps for people and businesses worldwide.
+<a href="https://itstudiosoft.com"><img src="banner.png" alt="IT Studio Soft — Software that makes things simpler." width="100%"></a>
 
 [![Website](https://img.shields.io/badge/itstudiosoft.com-2f5bff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://itstudiosoft.com)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@itstudiosoft)
